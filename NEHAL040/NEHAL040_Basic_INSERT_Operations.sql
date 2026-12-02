@@ -6,6 +6,10 @@
 --  Database: DreamHome
 -- =====================================================================
 
+-- Workbench turns on "safe updates" by default, which blocks UPDATE/DELETE
+-- whose WHERE clause is not on a key column (used in Exercise 1.8).
+SET SQL_SAFE_UPDATES = 0;
+
 CREATE DATABASE IF NOT EXISTS DreamHome;
 USE DreamHome;
 
